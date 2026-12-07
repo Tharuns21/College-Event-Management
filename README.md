@@ -30,10 +30,10 @@ Admin
 2. Open `index.html` in any browser
 
 ```
-git clone https://github.com/Tharuns21/college-event-management.git
+git clone https://github.com/Tharuns21/College-Event-Management.git
 ```
 
-Live demo: https://tharuns21.github.io/college-event-management/
+Live demo: https://tharuns21.github.io/College-Event-Management/
 
 ## Admin login
 Demo PIN is `1234`.
